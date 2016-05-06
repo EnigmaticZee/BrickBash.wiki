@@ -112,4 +112,20 @@ The consequence legend is explained below in Fig 1.2
 ![Fig 1.2](http://i.imgur.com/7N0BVKg.jpg)
 *Fig 1.2*
 
-Based on how likely it is for an error to occur and how severe the impact could be, the severity of risk has been rated. Anything that is almost certain to occur will have high risk and the one that has a rare occurrence will have low risk. However, if a risk is less likely to occur but it has a catastrophic consequence, it would still be regarded as high risk. Similarly, if a risk has catastrophic consequence, it is regarded as a high risk and if it has an insignificant consequence, would have low risk. Fig Z.Z expands on how the risk would be rated depending on likelihood criteria and their consequence.
+Based on how likely it is for an error to occur and how severe the impact could be, the severity of risk has been rated. Anything that is almost certain to occur will have high risk and the one that has a rare occurrence will have low risk. However, if a risk is less likely to occur but it has a catastrophic consequence, it would still be regarded as high risk. Similarly, if a risk has catastrophic consequence, it is regarded as a high risk and if it has an insignificant consequence, would have low risk. Fig 1.3 expands on how the risk would be rated depending on likelihood criteria and their consequence.
+
+![Fig 1.3](http://i.imgur.com/cciBA2Y.png)
+*Fig 1.3*
+
+### Risk Identification
+
+Risk Identification is the initial and the most important stage in the risk planning. For this project, an initial meeting was held to brainstorm through all the risks that may be encountered in the project. A number of issues were brought up in the meeting and were categorized. They are listed below:
+
+* Operational Risk
+* Technical Risk
+* Miscellaneous Risk
+
+The tables below lists these risks with a brief description and a risk rating. It also contains a risk mitigation description and the risk rating after the mitigation.
+
+![Fig 1.4](http://i.imgur.com/IVJ8SLJ.png)
+*Fig 1.4*
