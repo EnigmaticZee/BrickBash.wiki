@@ -31,6 +31,7 @@ The other consideration, Unreal Engine, was overlooked as no members of the team
 ### Scope
 
 > 1.1 In Scope
+
 *	 Game shall allow maximum of 1 Player.
 *	 Player shall be able to interact with the pad
 *	 Ball shall reflect off the pad and break the bricks
@@ -38,7 +39,9 @@ The other consideration, Unreal Engine, was overlooked as no members of the team
 *	 Game shall record Top 10 high scores
 *	 Player shall be able to mute music
 *	 Player shall get maximum of 3 lives
+
 > 1.1.1 Considerations
+
 *	Game shall have different levels
 *	Game shall have different difficulty settings
 *	Players shall be able to turn off sound fx
