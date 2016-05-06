@@ -47,7 +47,9 @@ The other consideration, Unreal Engine, was overlooked as no members of the team
 *	Players shall be able to turn off sound fx
 *	Players shall be able to change backgrounds of the game
 *	 Power-ups - enhancing playing experience
+
 > 2.1 Out Scope
+
 *	 Multiplayer option
 *	 Co-op options
 *	 Changing resolution
