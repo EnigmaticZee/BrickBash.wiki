@@ -141,3 +141,9 @@ The following assumptions for the development of BrickBash:
 
 In addition, according to the Casual Games Market Report, the following characteristics of video game users has been assumed:
 (Casual Games Association, 2007)
+
+## Target Customers
+
+![](http://i.imgur.com/Pw7QQId.png)
+
+The target players for the game are casual gamers aged 9-17 years old, however players of the game are expected to be of all ages. The game will be a short in duration which ensures that it doesn’t consume too much time, ideal for casual gamers. Furthermore, the simplicity of the game means the gamers from the lower age bracket can still enjoy the game without having to think a lot about the strategy. “Casual Gamers”
