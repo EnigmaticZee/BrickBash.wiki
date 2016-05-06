@@ -134,10 +134,10 @@ The tables below lists these risks with a brief description and a risk rating. I
 
 The following assumptions for the development of BrickBash:  
 
-*Users will have access to either a Window’s based PC or OSX machine
-*Users have access to the internet
-*Users are familiar with an app store or downloading software via the internet
-*Users are familiar with a GUI game or have previously played a game  
+* Users will have access to either a Window’s based PC or OSX machine
+* Users have access to the internet
+* Users are familiar with an app store or downloading software via the internet
+* Users are familiar with a GUI game or have previously played a game  
 
 In addition, according to the Casual Games Market Report, the following characteristics of video game users has been assumed:
 (Casual Games Association, 2007)
