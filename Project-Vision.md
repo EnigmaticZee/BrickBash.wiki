@@ -28,7 +28,7 @@ All members of the team have the most experience with the SwinGame, having used 
 
 The other consideration, Unreal Engine, was overlooked as no members of the team had any previous experience. Unreal is a professional grade game engine but would require significant training to implement with BrickBash
 
-### Scope
+## Scope
 
 > 1.1 In Scope
 
@@ -56,3 +56,38 @@ The other consideration, Unreal Engine, was overlooked as no members of the team
 *	Color Blind Mode
 
 ![](http://i.imgur.com/pFgIpmy.png)
+
+## Cost Estimation & Funding Strategy
+
+All man hours completed are of a volunteer basis. No funding will be provided for the duration of the project.
+According to Casual Games Market Report 2007, expected price points for casual games in less than $20 dollars, local currency, to free (Casual Games Association, 2007). This pricing guideline will need to be considered in the release plan and been considered an assumption of the implementation of BrickBash.
+
+##Release Plan
+
+### Sprints
+
+* Sprint 1 - 5 Business Days
+
+> Day 1
+* 5th May 2016
+
+> Day 5
+* 15th May 2016
+
+> Completion Date
+* 15th May 2016
+
+* Sprint 2 - 8 Business Days
+
+> Day 1
+* 6th May 2016
+
+> Day 5
+* 25th May 2016
+
+> Completion Date
+* 25th May 2016
+
+> Release
+
+Projected release date will be Wednesday 25th of May, however additional time for a final sprint may be allowed, depending on the instruction of the Agile coach. It is unknown the actual deadline for this project, but a shippable product must be implemented by the completion of Sprint 2.
