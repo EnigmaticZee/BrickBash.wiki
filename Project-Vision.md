@@ -10,3 +10,20 @@ This group is committed to providing small games for the casual players which ca
 
 ### Technical Architecture
 
+*Unity Engine*
+
+The game will be developed in Unity 5.2 Engine and be scripted in C#. Unity was chosen as it is a platform designed specifically to develop games, providing a specialised platform and toolset for game development. 
+
+* C#*
+
+Similarly, C# was chosen as the scripting language as it commonly used language. All members of the team have previous experience in C#, a significant advantage over other languages
+
+>Considerations
+
+* SwinGame*
+
+All members of the team have the most experience with the SwinGame, having used it for the majority of previous coding projects. SwinGame, although easy to implement, would take a longer period of time to develop BrickBash with. This is opposed to Unity, which allows many animation properties and tecniques to be developed using a designer, in a specialaised Unity IDE. This is expected to save the team considerable team, allowing us extend the original vision of BrickBash once functionally complete. SwinGame would require significantly more work to implement game animation and physics.
+
+* Unreal Engine*
+
+The other consideration, Unreal Engine, was overlooked as no members of the team had any previous experience. Unreal is a professional grade game engine but would require significant training to implement with BrickBash
