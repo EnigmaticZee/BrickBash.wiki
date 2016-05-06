@@ -105,4 +105,11 @@ Each of the risks have been given likelihood rating. The consequences of each ri
 Fig 1.1 explains the likelihood criteria.
 
 ![Fig 1.1](http://i.imgur.com/5iGI9Ce.png)
-*Fig 1.1*
+*Fig 1.1 Likelihood criteria*
+
+The consequence legend is explained below in Fig 1.2
+
+![Fig 1.2](http://i.imgur.com/7N0BVKg.jpg)
+*Fig 1.1 Consequence Legend*
+
+Based on how likely it is for an error to occur and how severe the impact could be, the severity of risk has been rated. Anything that is almost certain to occur will have high risk and the one that has a rare occurrence will have low risk. However, if a risk is less likely to occur but it has a catastrophic consequence, it would still be regarded as high risk. Similarly, if a risk has catastrophic consequence, it is regarded as a high risk and if it has an insignificant consequence, would have low risk. Fig Z.Z expands on how the risk would be rated depending on likelihood criteria and their consequence.
