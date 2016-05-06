@@ -89,6 +89,6 @@ According to Casual Games Market Report 2007, expected price points for casual g
 * 25th May 2016
 
 
-> Release
+### Release
 
 Projected release date will be Wednesday 25th of May, however additional time for a final sprint may be allowed, depending on the instruction of the Agile coach. It is unknown the actual deadline for this project, but a shippable product must be implemented by the completion of Sprint 2.
