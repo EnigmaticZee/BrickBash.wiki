@@ -12,7 +12,7 @@ This group is committed to providing small games for the casual players which ca
 
 * Unity Engine
 
-The game will be developed in Unity 5.2 Engine and be scripted in C#. Unity was chosen as it is a platform designed specifically to develop games, providing a specialised platform and toolset for game development. 
+The game will be developed in Unity 5.2 Engine and be scripted in C#. Unity was chosen as it is a platform designed specifically to develop games, providing a specialized platform and toolset for game development. 
 
 * C#
 
@@ -22,7 +22,7 @@ Similarly, C# was chosen as the scripting language as it commonly used language.
 
 * SwinGame
 
-All members of the team have the most experience with the SwinGame, having used it for the majority of previous coding projects. SwinGame, although easy to implement, would take a longer period of time to develop BrickBash with. This is opposed to Unity, which allows many animation properties and tecniques to be developed using a designer, in a specialaised Unity IDE. This is expected to save the team considerable team, allowing us extend the original vision of BrickBash once functionally complete. SwinGame would require significantly more work to implement game animation and physics.
+All members of the team have the most experience with the SwinGame, having used it for the majority of previous coding projects. SwinGame, although easy to implement, would take a longer period of time to develop BrickBash with. This is opposed to Unity, which allows many animation properties and techniques to be developed using a designer, in a specialized Unity IDE. This is expected to save the team considerable team, allowing us to extend the original vision of BrickBash once functionally complete. SwinGame would require significantly more work to implement game animation and physics.
 
 * Unreal Engine
 
@@ -32,7 +32,7 @@ The other consideration, Unreal Engine, was overlooked as no members of the team
 
 > 1.1 In Scope
 
-*	 Game shall allow maximum of 1 Player.
+*	 Game shall allow the maximum of 1 Player.
 *	 Player shall be able to interact with the pad
 *	 Ball shall reflect off the pad and break the bricks
 *	 Player shall be able to record their name in Highscore
@@ -59,7 +59,7 @@ The other consideration, Unreal Engine, was overlooked as no members of the team
 
 ## Cost Estimation & Funding Strategy
 
-All man hours completed are of a volunteer basis. No funding will be provided for the duration of the project.
+All man hours completed are on a volunteer basis. No funding will be provided for the duration of the project.
 According to Casual Games Market Report 2007, expected price points for casual games in less than $20 dollars, local currency, to free (Casual Games Association, 2007). This pricing guideline will need to be considered in the release plan and been considered an assumption of the implementation of BrickBash.
 
 ##Release Plan
@@ -91,7 +91,7 @@ According to Casual Games Market Report 2007, expected price points for casual g
 
 ### Release
 
-Projected release date will be Wednesday 25th of May, however additional time for a final sprint may be allowed, depending on the instruction of the Agile coach. It is unknown the actual deadline for this project, but a shippable product must be implemented by the completion of Sprint 2.
+Projected release date will be Wednesday 25th of May, however, additional time for a final sprint may be allowed, depending on the instruction of the Agile coach. It is unknown the actual deadline for this project, but a shippable product must be implemented by the completion of Sprint 2.
 
 ## Risks
 
@@ -100,7 +100,7 @@ Projected release date will be Wednesday 25th of May, however additional time fo
 The risk is an inevitable part of any project. Hence, it is essential to analyze the potential risks, their impact on the project and the factors that can help control or mitigate these risks. This section outlines the most likely risks that may be encountered throughout this project. The next section explains what methodology was used to rate each risk.
 
 ### Risk Rating Methodology
-Each of the risks have been given likelihood rating. The consequences of each risks have also been classified into different rankings. Finally, the likelihood and consequences rating are compared to provide a rating for the risk.
+Each of the risks has been given likelihood rating. The consequences of each risk have also been classified into different rankings. Finally, the likelihood and consequences rating are compared to provide a rating for the risk.
 
 Fig 1.1 explains the likelihood criteria.
 
@@ -146,12 +146,27 @@ In addition, according to the Casual Games Market Report, the following characte
 
 ![](http://i.imgur.com/Pw7QQId.png)
 
-The target players for the game are casual gamers aged 9-17 years old, however players of the game are expected to be of all ages. The game will be a short in duration which ensures that it doesn’t consume too much time, ideal for casual gamers. Furthermore, the simplicity of the game means the gamers from the lower age bracket can still enjoy the game without having to think a lot about the strategy. “Casual Gamers”
+The target players for the game are casual gamers aged 9-17 years old, however, players of the game are expected to be of all ages. The game will be short in duration which ensures that it doesn’t consume too much time, ideal for casual gamers. Furthermore, the simplicity of the game means the players from the lower age bracket can still enjoy the game without having to think a lot about the strategy. “Casual Gamers”
 
 ## Software development process
 
 Agile methodologies will be used for the development of BrickBash. Scrum will be used due to its simplicity and familiarity  
 
-With Scrum methodology, the “Product Owner” works closely with the team to identify and prioritize functionality in form of a “Product Backlog”. The Product Backlog consists of features, bug fixes, non-functional requirements or whatever needs to be done in order to successfully deliver a working product. With priorities driven by the Product Owner, work is broken down in to “Sprints” which typically last 30 days. BrickBash will be using 2 occurrences of 10 day sprints, based on the demonstration date of 25th May 2016.  
+With Scrum methodology, the “Product Owner” works closely with the team to identify and prioritize functionality in the form of a “Product Backlog”. The Product Backlog consists of features, bug fixes, non-functional requirements or whatever needs to be done in order to successfully deliver a working product. With priorities driven by the Product Owner, work is broken down into “Sprints” which typically last 30 days. BrickBash will be using 2 occurrences of 10-day sprints, based on the demonstration date of 25th May 2016.  
 
 Once a Sprint’s Product Backlog is committed, no additional functionality can be added to the Sprint except by the team. Once a Sprint has been delivered, the Product Backlog is analyzed and reprioritized, if necessary, and the next set of functionality is selected for the next Sprint.
+
+## Team Makeup
+
+> Al Hutchings  
+
+Al will be the product owner for BrickBash. Al has the least experience developing software from a technical perspective but the most experience leading a team.
+Al will not be coding the game but will be closely involved in the development process overseeing how the product is shaping up. He will be providing the constructive feedback representing the broader customer’s point of view. He will have a key role in the decision making regarding any features if required.
+
+> Krishna Adhikari  
+
+Krishna Adhikari will be taking both the role of team leader and team member. He will be the team leader in programming aspect. He will be putting all the scripts together and setting up the scenes in Unity. He will be compiling all the resources and putting them together. The actual scripting will, however, be shared between Krishna and Zaid.
+
+> Zaid Shakil  
+
+Zaid is also sharing the role of team leader and team member with Krishna. He will be leading the team in the graphics aspect. He would be in charge of making the graphics or finding them if required. He will be managing all the other resources like graphics and sound. Krishna will, however, be assisting him if required.
