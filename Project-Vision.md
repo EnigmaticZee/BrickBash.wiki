@@ -27,3 +27,6 @@ All members of the team have the most experience with the SwinGame, having used 
 * Unreal Engine
 
 The other consideration, Unreal Engine, was overlooked as no members of the team had any previous experience. Unreal is a professional grade game engine but would require significant training to implement with BrickBash
+
+### Scope
+
