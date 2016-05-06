@@ -92,3 +92,16 @@ According to Casual Games Market Report 2007, expected price points for casual g
 ### Release
 
 Projected release date will be Wednesday 25th of May, however additional time for a final sprint may be allowed, depending on the instruction of the Agile coach. It is unknown the actual deadline for this project, but a shippable product must be implemented by the completion of Sprint 2.
+
+## Risks
+
+### Risk Management Plan
+
+The risk is an inevitable part of any project. Hence, it is essential to analyze the potential risks, their impact on the project and the factors that can help control or mitigate these risks. This section outlines the most likely risks that may be encountered throughout this project. The next section explains what methodology was used to rate each risk.
+
+### Risk Rating Methodology
+Each of the risks have been given likelihood rating. The consequences of each risks have also been classified into different rankings. Finally, the likelihood and consequences rating are compared to provide a rating for the risk.
+
+Fig 1.1 explains the likelihood criteria.
+
+![Fig 1.1](http://i.imgur.com/5iGI9Ce.png)
