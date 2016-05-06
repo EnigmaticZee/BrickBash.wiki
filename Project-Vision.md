@@ -10,7 +10,7 @@ This group is committed to providing small games for the casual players which ca
 
 ### Technical Architecture
 
-*Unity Engine*
+* Unity Engine*
 
 The game will be developed in Unity 5.2 Engine and be scripted in C#. Unity was chosen as it is a platform designed specifically to develop games, providing a specialised platform and toolset for game development. 
 
