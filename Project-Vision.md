@@ -147,3 +147,9 @@ In addition, according to the Casual Games Market Report, the following characte
 ![](http://i.imgur.com/Pw7QQId.png)
 
 The target players for the game are casual gamers aged 9-17 years old, however players of the game are expected to be of all ages. The game will be a short in duration which ensures that it doesn’t consume too much time, ideal for casual gamers. Furthermore, the simplicity of the game means the gamers from the lower age bracket can still enjoy the game without having to think a lot about the strategy. “Casual Gamers”
+
+## Software development process
+
+Agile methodologies will be used for the development of BrickBash. Scrum will be used due to its simplicity and familiarity
+With Scrum methodology, the “Product Owner” works closely with the team to identify and prioritize functionality in form of a “Product Backlog”. The Product Backlog consists of features, bug fixes, non-functional requirements or whatever needs to be done in order to successfully deliver a working product. With priorities driven by the Product Owner, work is broken down in to “Sprints” which typically last 30 days. BrickBash will be using 2 occurrences of 10 day sprints, based on the demonstration date of 25th May 2016. 
+Once a Sprint’s Product Backlog is committed, no additional functionality can be added to the Sprint except by the team. Once a Sprint has been delivered, the Product Backlog is analyzed and reprioritized, if necessary, and the next set of functionality is selected for the next Sprint.
