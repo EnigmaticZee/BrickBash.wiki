@@ -105,3 +105,4 @@ Each of the risks have been given likelihood rating. The consequences of each ri
 Fig 1.1 explains the likelihood criteria.
 
 ![Fig 1.1](http://i.imgur.com/5iGI9Ce.png)
+*Fig 1.1*
