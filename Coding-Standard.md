@@ -3,10 +3,10 @@
 In-line comments when something requires explaining (not every line), explain purpose of each function in summary comment, including details about each variable/parameter used.  
 e.g  
     // Use this for initialization
-	    void Awake () {
-		    rb = GetComponent<Rigidbody> ();
+    	void Awake () {
+    		rb = GetComponent<Rigidbody> ();
 	
-	    }
+    	}
 
 
 
