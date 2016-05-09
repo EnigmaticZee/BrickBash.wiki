@@ -1,6 +1,6 @@
 Welcome to the BrickBash wiki!
 
-**Project Manager  **
+**Project Manager**
 
 Alstair
 
