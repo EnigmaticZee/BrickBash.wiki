@@ -4,9 +4,7 @@ In-line comments when something requires explaining (not every line), explain pu
 e.g  
 // Use this for initialization
 	void Awake () {
-		rb = GetComponent<Rigidbody> ();
-	
-	}
+		rb = GetComponent<Rigidbody> ();}
 
 
 
