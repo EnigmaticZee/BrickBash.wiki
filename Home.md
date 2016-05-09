@@ -1,15 +1,19 @@
 Welcome to the BrickBash wiki!
 
-Project Manager
+**Project Manager  **
+
 Alstair
 
-Scripting
+**Scripting**  
+
 Zaid Shakil
 Krishna
 
-Graphics
+**Graphics**  
+
 Krishna
 Zaid Shakil
 
-Sound
+**Sound**  
+
 Zaid Shakil 
