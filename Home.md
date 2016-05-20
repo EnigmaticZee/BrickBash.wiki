@@ -2,7 +2,7 @@ Welcome to the BrickBash wiki!
 
 **Project Manager**
 
-Alstair
+Alistair Hutchings
 
 **Scripting**  
 
