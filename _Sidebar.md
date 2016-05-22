@@ -2,7 +2,7 @@
 
 Gameplay
 * [Rules](https://github.com/EnigmaticZee/BrickBash/wiki/Rules)
-*[User Interface](https://github.com/EnigmaticZee/BrickBash/wiki/User-Interface)
+* [User Interface](https://github.com/EnigmaticZee/BrickBash/wiki/User-Interface)
 
 For Developers
 * [Coding Standards](https://github.com/EnigmaticZee/BrickBash/wiki/Coding-Standard)
