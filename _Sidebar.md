@@ -2,6 +2,7 @@
 
 For Developers
 * [Coding Standards](https://github.com/EnigmaticZee/BrickBash/wiki/Coding-Standard)
+* [Unused Files](https://github.com/EnigmaticZee/BrickBash/wiki/Unused-Files)
 
 [Project Vision](https://github.com/EnigmaticZee/BrickBash/wiki/Project-Vision)
 * [Requirements](https://github.com/EnigmaticZee/BrickBash/wiki/Project-Requirements)
