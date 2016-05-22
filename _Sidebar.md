@@ -1,3 +1,5 @@
+[Home](https://github.com/EnigmaticZee/BrickBash/wiki)
+
 For Developers
 * [Coding Standards](https://github.com/EnigmaticZee/BrickBash/wiki/Coding-Standard)
 
