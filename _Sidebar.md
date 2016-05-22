@@ -18,4 +18,4 @@ Project Plan
 * [Game Design](https://github.com/EnigmaticZee/BrickBash/wiki/Game-Design)
 * [User Story Completion](https://github.com/EnigmaticZee/BrickBash/wiki/User-Stories)
 * [Sprint 1 User Stories](https://github.com/EnigmaticZee/BrickBash/wiki/Sprint-1---User-stories)
-* [Sprint 2 User Stories](https://github.com/EnigmaticZee/BrickBash/wiki/User-Stories-Sprint-)
+* [Sprint 2 User Stories](https://github.com/EnigmaticZee/BrickBash/wiki/User-Stories---Sprint-2)
