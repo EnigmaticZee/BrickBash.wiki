@@ -1,5 +1,8 @@
 [Home](https://github.com/EnigmaticZee/BrickBash/wiki)
 
+Gameplay
+[Rules](https://github.com/EnigmaticZee/BrickBash/wiki/Rules)
+
 For Developers
 * [Coding Standards](https://github.com/EnigmaticZee/BrickBash/wiki/Coding-Standard)
 * [Unused Files](https://github.com/EnigmaticZee/BrickBash/wiki/Unused-Files)
