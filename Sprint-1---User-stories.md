@@ -1,3 +1,5 @@
+A listing of all User stories from the Product Backlog, attached to backlog tasks.
+
 ## Code the bricks	
 As a player, I want to be able to bash the bricks with the ball, so I can score points
 ## Code the ball behaviour	
