@@ -1,28 +1,37 @@
-User Interface
-Loading
+## Menu
 
-The first thing you will see when the game is launched is the name of the game, which in this case is Battlefield. After the game has loaded it will take you the games main menu, up to this point the user has not had any interaction with the game.
+Main menu provides two options, Play and Quit.
 
-Menu
+## Play
 
-Once in the main menu the user has some options available to him/her. With the use of either the mouse or keyboard the user can select from either "New Game", "Settings", "Rules", "About" and "Quit".
+Click Play begins a game session.
 
-New Game
+## Quit
 
-The first option the player has is to start a new game by click "New Game". You are then given an option to verse an AI or play against another person. Once you are ready to start the game, the user will click the "Start" button and the game will commence. On the screen the players grid will be taking up half of the screen and the opponents grid will be taking up the other half of the screen. With the use of the mouse you are able to select parts of the enemy grid. In addition you have the option to pause the game by clicking the "Pause" button, where you will be given further options to either access the "Settings" pages or "Quit" which will take the player back to the Main Menu. Once the game has a winner, the winning player will see a "Winner" message appear on screen or a "Loser" message if he/she lost. Only one option will remain, being "Return to Menu"
+Quitting, exits the game.
 
-Settings
+# In Game
 
-The "Settings" page lets the user change the settings of the game. This would include things such as sound and music volume which can be adjusted by the slider. Other options like screen resolution can also be change, where the resolution options are accessed through a drop down menu. Once the user is happy with all the changes, pressing the "Back" button will take the user back to the menu.
+## Paddle
 
-Rules
+The paddle appears at the bottom of the screen. At the start of the game, the paddle will contain the ball on top 
 
-Clicking on "Rules" will send the user to a screen where the game is explained. The rules will be a number of screen that the user can go through by clicking on a "Next" button. There will also be a "Back" button that takes the user back to the Main Menu.
+## Lives
 
-About
+In the bottom, right hand corner of the screen, is the current players total lives. Each time the player loses a life, the score will decrease
 
-The "About screen would contain details of the game with a list of all the people who were involved in the production and development of the game. The can be excited at anytime by click the "Back" button with the mouse.
+## Mute
 
-Quit
+A toggle for to mute is located in the bottom right hand corner of the screen. Toggling this switch will mute all sound effects.
 
-The final option the user has is the option to quit the game completely which can easily be done by clicking the "Quit" button in the main menu.
+## Score
+
+The score is displayed in the upper left hand corner of the screen. Each time a brick is bashed, the score increases.
+
+## Gameplay Area
+
+The gameplay area, or "the arch" is where the game is played. The ball bounces off the edges of "the arch" to destroy the bricks within it.
+
+## Bricks
+
+Bricks must be smashed with the ball to score points. Bricks at the top of "the arch" must be hit twice to score points.
