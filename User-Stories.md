@@ -1,3 +1,10 @@
+User stories for Brickbash. 
+Contains a listing of each user story and the relevant implemented feature. All stories are up to date as of 23/05/16
+
+A complete log of user stories can be found [here](https://onedrive.live.com/redir?page=view&resid=3125396B81DF4037!631511&authkey=!AF4GEuZyFta6yuY) 
+
+### Satified:
+
 Code the bricks 
 > As a player, I want to be able to bash the bricks with the ball, so I can score points 
 
@@ -35,7 +42,23 @@ Create 3 Different Difficultys
 > As a player, I want to be able change the speed of the ball, So i can challenge myself to score more points	
 
 Player should be able to record their own name	
-As a player, I want to be able to record my name when I acheive a high score so I can beat my friends	
+> As a player, I want to be able to record my name when I acheive a high score so I can beat my friends	
 
 Implement Top 10 High Scores	
-As a player, I want to know the top 10 high scores, so I can challenge myself and my friends
+> As a player, I want to know the top 10 high scores, so I can challenge myself and my friends
+
+Distribution Plan	
+> As a developer, I want to be able to extend BrickBash's source, so create my own version of the game
+
+Acceptance Testing - Sprint 2	
+> As a player, I want to be able to play my game on my computer, because I already own one
+
+
+### Not Satisfied:
+
+> As a player, I want to have different difficult levels, so I can challenge myself
+
+> As a player, I want to have different level designs, so my game is interesting and addicting
+
+> As a player, I want to have power ups, so my game is interesting and challenging
+
