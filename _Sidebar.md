@@ -1,5 +1,5 @@
 [Home](https://github.com/EnigmaticZee/BrickBash/wiki)
-* [Get Started](https://github.com/EnigmaticZee/BrickBash/wiki/Get-Started)
+* [Get Started] (https://github.com/EnigmaticZee/BrickBash/wiki/Get-Started)
 
 Gameplay
 * [Rules](https://github.com/EnigmaticZee/BrickBash/wiki/Rules)
