@@ -54,6 +54,9 @@ The other consideration, Unreal Engine, was overlooked as no members of the team
 *	 Changing resolution
 *	Color Blind Mode
 
+
+
+
 ![](http://i.imgur.com/pFgIpmy.png)
 
 ## Cost Estimation & Funding Strategy
