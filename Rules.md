@@ -1,10 +1,12 @@
+This is game called Brickbash. In the game, a layer of bricks lines the top of the screen. A ball travels across the screen, bouncing off the top and side walls of the screen. When a brick is hit, the ball bounces away and the brick is destroyed. The player loses a turn when the ball touches the bottom of the screen. To prevent this from happening, the player has a movable paddle to bounce the ball upward, keeping it in play. Bricks along the top row (indicated by a different colour), require two hits to be destroyed.
+
 # Rules
 
-* One move per turn
+* Players get a maximum of 3 lives
+* Bricks must be hit with the ball to score points 
+* The ball can bounce off the the sides and the top of the gameplay area
+* Top bricks (indicated by a different colour) require two hits to be destroyed
+* If the ball touches the bottom of the screen, a life is lost
+* If all lives are lost, the game ends
+* If all bricks are bashed, **you win** and can play again.
 * No cheating
-* All ships must be on the grid
-* Miss markers must be placed on the missed area (For real life)
-* Hit markers must be told truthfully (For real life)
-* Mechanics
-
-This is game called Brickbash. The aim of Brickbash is t essentially you are shooting blind against another player. With the use of a 10 x 10 grid set, the ships must be placed onto it. Each turn, players choose a location on the grid (e.g. A9) and depending on the result, the announcer prints whether or not its a hit/miss. However, players can only move once per turn and each players turn starts when the other ends. The ships will be sunk/destroyed when all the points of the ship are hit
