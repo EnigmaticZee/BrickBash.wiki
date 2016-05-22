@@ -1,6 +1,8 @@
 ## Current Requirements
 
-Current requirements for Brickbash. A log of all requirements can be found [here](https://onedrive.live.com/redir?page=view&resid=3125396B81DF4037!630901&authkey=!AI8d-rJPZPCXshg)
+Current requirements for Brickbash. 
+
+A log of all requirements can be found [here](https://onedrive.live.com/redir?page=view&resid=3125396B81DF4037!630901&authkey=!AI8d-rJPZPCXshg)
 
 1.     Brickbash will allow a maximum of 1 Player per game session
 1.     Gamers will be able to interact with the gameplay ball with the gameplay pad
