@@ -1,6 +1,4 @@
-# # Gameplay
-
-## Rules
+# Rules
 
 * One move per turn
 * No cheating
