@@ -170,13 +170,14 @@ Zaid is also sharing the role of team leader and team member with Krishna. He wi
 
 ## Communication
 
-*Slack*
-*Plugs into existing tools*
-*Familiar to the team*
-
 > Trello
 
 Trello would be another important component of communication for the team. The fact that everyone has already used it makes it effective are implementable from Day 1. This will be the platform where everything will be recorded. After every meeting, when the tasks are divided, they will be put as cards, and assigned to the respective members with the due date. There will be sections for To DO, Doing Completed, Project Backlog, Iteration Backlogs and General items. This will be a visual representation of how the team is moving and how much of the assigned task have been achieved.
+
+> Slack
+
+Slack allows connectivity to Trello, facilitating group discussion and a centralised location for group activity notification. When cards are update on the group Trello board, notification is provided to the entire group
+
 
 >Toggle
 
