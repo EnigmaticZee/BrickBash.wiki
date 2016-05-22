@@ -36,6 +36,8 @@
 	
 ![Distribution Checklist](https://onedrive.live.com/redir?resid=3125396B81DF4037!631672&authkey=!AJ7T_DLpcubebsI&v=3&ithint=photo%2cPNG)
 
+If image not available, it can be found [here](https://onedrive.live.com/redir?resid=3125396B81DF4037!631672&authkey=!AJ7T_DLpcubebsI&v=3&ithint=photo%2cPNG)
+
 ***
 
 # RECOMMENDATION
