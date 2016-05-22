@@ -14,6 +14,7 @@ For Developers
 Project Plan
 * [Project Vision](https://github.com/EnigmaticZee/BrickBash/wiki/Project-Vision)
 * [Requirements](https://github.com/EnigmaticZee/BrickBash/wiki/Project-Requirements)
+* [Game Design](https://github.com/EnigmaticZee/BrickBash/wiki/Game-Design)
 * [User Story Completion](https://github.com/EnigmaticZee/BrickBash/wiki/User-Stories)
 * [Sprint 1](https://github.com/EnigmaticZee/BrickBash/wiki/User-Stories-Sprint-1)
 * [Sprint 2](https://github.com/EnigmaticZee/BrickBash/wiki/User-Stories-Sprint-)
