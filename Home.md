@@ -2,7 +2,7 @@
 
 This code project was completed by Swinburne University Students using Agile Methodogies
 
-Ready to start playing? Click [here](https://github.com/EnigmaticZee/BrickBash/wiki/Home/Get-sSarted)
+Ready to start playing? Click [here](https://github.com/EnigmaticZee/BrickBash/wiki/Home/Get-Started)
 
 **Project Manager**
 
