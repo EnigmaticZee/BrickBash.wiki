@@ -1,8 +1,8 @@
-Welcome to the BrickBash wiki!
+# Welcome to the BrickBash wiki!
 
 This code project was completed by Swinburne University Students using Agile Methodogies
 
-Ready to start playing? Click [here](https://github.com/EnigmaticZee/BrickBash/wiki/Home/get-started)
+Ready to start playing? Click [here](https://github.com/EnigmaticZee/BrickBash/wiki/Home/Get-sSarted)
 
 **Project Manager**
 
