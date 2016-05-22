@@ -3,7 +3,7 @@ Contains a listing of each user story and the relevant implemented feature. All 
 
 A complete log of user stories can be found [here](https://onedrive.live.com/redir?page=view&resid=3125396B81DF4037!631511&authkey=!AF4GEuZyFta6yuY) 
 
-### Satified:
+### Satisfied:
 
 Code the bricks 
 > As a player, I want to be able to bash the bricks with the ball, so I can score points 
