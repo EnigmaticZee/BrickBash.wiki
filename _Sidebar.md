@@ -10,7 +10,7 @@ For Developers
 * [Coding Standards](https://github.com/EnigmaticZee/BrickBash/wiki/Coding-Standard)
 * [Unused Files](https://github.com/EnigmaticZee/BrickBash/wiki/Unused-Files)
 * [Extension Ideas](https://github.com/EnigmaticZee/BrickBash/wiki/Extension-Ideas)
-* [Known Bugs](https://github.com/EnigmaticZee/BrickBash/wiki/Known-Bugs)
+* [Bugs](https://github.com/EnigmaticZee/BrickBash/wiki/Bugs)
 
 Project Plan
 * [Project Vision](https://github.com/EnigmaticZee/BrickBash/wiki/Project-Vision)
