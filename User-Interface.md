@@ -16,6 +16,8 @@ Quitting, exits the game.
 
 The paddle appears at the bottom of the screen. At the start of the game, the paddle will contain the ball on top 
 
+![Paddle](http://imgur.com/UE807CU)
+
 ## Lives
 
 In the bottom, right hand corner of the screen, is the current players total lives. Each time the player loses a life, the score will decrease
