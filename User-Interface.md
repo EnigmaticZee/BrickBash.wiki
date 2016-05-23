@@ -2,13 +2,19 @@
 
 Main menu provides two options, Play and Quit.
 
+![menu](http://i.imgur.com/Nr8ghMT.png)
+
 ## Play
 
 Click Play begins a game session.
 
-## Quit
+![Play](http://i.imgur.com/okBYMAT.png)
 
-Quitting, exits the game.
+## Exit
+
+Exit, quits the game and returns to the menu.
+
+![Exit](http://i.imgur.com/Vl7aaO9.png)
 
 # In Game
 
@@ -27,6 +33,8 @@ In the bottom, right hand corner of the screen, is the current players total liv
 ## Mute
 
 A toggle for to mute is located in the top right hand corner of the screen. Toggling this switch will mute all sound effects.
+
+![mute](http://i.imgur.com/okBYMAT.png)
 
 ## Score
 
