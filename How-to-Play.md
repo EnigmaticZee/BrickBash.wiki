@@ -2,6 +2,8 @@
 
 To Begin playing click Play from the Main Menu. The play button begins a game session.
 
+![Play](http://i.imgur.com/okBYMAT.png)
+
 ## Paddle
 
 At the bottom of the screen, you will see the ball and paddle. The paddle can be moved with the LEFT and RIGHT buttons.
@@ -12,11 +14,13 @@ To launch the ball, press the SPACE button on your computer. The ball will launc
 
 ## Scoring Points
 
-To score points, the ball will need to "bash" the bricks. When the ball colides with the brick your score will increase. Be careful, the bricks at the top require more than one hit!
+To score points, the ball will need to "bash" the bricks. When the ball collides with the brick your score will increase. Be careful, the bricks at the top require more than one hit!
+
+
 
 ## Bouncing the ball
 
-When the ball hits the the edges of the arch, it will bounce. When the ball bounces towards the bottom of the screen, you will need to bounce it back up using the paddle. Align the paddle using the LEFT and RIGHT keys on your keyboard. The ball will bounce off and the game continues!
+When the ball hits the edges of the arch, it will bounce. When the ball bounces towards the bottom of the screen, you will need to bounce it back up using the paddle. Align the paddle using the LEFT and RIGHT keys on your keyboard. The ball will bounce off and the game continues!
 
 ## Lives
 
@@ -26,13 +30,19 @@ If the ball drops to the bottom of the screen, you will lose a life. Remember: y
 
 If you destroy all the bricks, and still have a live(s) remaining. You win!
 
+![Win](http://i.imgur.com/hfhYJ2p.png)
+
 ## You Lose!
 
 If your number of lives reaches zero, You lose :(
 
+![Lose](http://i.imgur.com/F9UCa8x.png)
+
 ## Game Over
 
 At the end of each game, you can click play again, to continue playing or quit the game and return to the menu.
+
+![Lose](http://i.imgur.com/F9UCa8x.png)
 
 ## Bricks
 
