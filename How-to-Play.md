@@ -14,6 +14,8 @@ At the bottom of the screen, you will see the ball and paddle. The paddle can be
 
 To launch the ball, press the SPACE button on your computer. The ball will launch at a random angle and start bouncing
 
+![launch](http://i.imgur.com/xW6Lry2.png)
+
 ## Scoring Points
 
 To score points, the ball will need to "bash" the bricks. When the ball collides with the brick your score will increase. Be careful, the bricks at the top require more than one hit!
