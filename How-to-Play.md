@@ -8,6 +8,8 @@ To Begin playing click Play from the Main Menu. The play button begins a game se
 
 At the bottom of the screen, you will see the ball and paddle. The paddle can be moved with the LEFT and RIGHT buttons.
 
+![Left and Right](http://i.imgur.com/SdriRID.png)
+
 ## Launch
 
 To launch the ball, press the SPACE button on your computer. The ball will launch at a random angle and start bouncing
@@ -16,11 +18,13 @@ To launch the ball, press the SPACE button on your computer. The ball will launc
 
 To score points, the ball will need to "bash" the bricks. When the ball collides with the brick your score will increase. Be careful, the bricks at the top require more than one hit!
 
-
+![Points](http://i.imgur.com/zBhjdT5.png)
 
 ## Bouncing the ball
 
 When the ball hits the edges of the arch, it will bounce. When the ball bounces towards the bottom of the screen, you will need to bounce it back up using the paddle. Align the paddle using the LEFT and RIGHT keys on your keyboard. The ball will bounce off and the game continues!
+
+![Bounce](http://i.imgur.com/if7004t.png)
 
 ## Lives
 
