@@ -26,6 +26,8 @@ When the ball hits the edges of the arch, it will bounce. When the ball bounces 
 
 If the ball drops to the bottom of the screen, you will lose a life. Remember: you only get 3 lives per game.
 
+![Lives](http://i.imgur.com/PXKwJMH.png)
+
 ## You Win!
 
 If you destroy all the bricks, and still have a live(s) remaining. You win!
@@ -47,3 +49,5 @@ At the end of each game, you can click play again, to continue playing or quit t
 ## Bricks
 
 Bricks must be smashed with the ball to score points. Bricks at the top of "the arch" must be hit twice to score points.
+
+![Double Brick](http://i.imgur.com/OdBKwc4.png)
