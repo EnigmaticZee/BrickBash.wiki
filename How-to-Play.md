@@ -20,6 +20,8 @@ To score points, the ball will need to "bash" the bricks. When the ball collides
 
 ![Points](http://i.imgur.com/zBhjdT5.png)
 
+![Double Brick](http://i.imgur.com/OdBKwc4.png)
+
 ## Bouncing the ball
 
 When the ball hits the edges of the arch, it will bounce. When the ball bounces towards the bottom of the screen, you will need to bounce it back up using the paddle. Align the paddle using the LEFT and RIGHT keys on your keyboard. The ball will bounce off and the game continues!
@@ -49,9 +51,3 @@ If your number of lives reaches zero, You lose :(
 At the end of each game, you can click play again, to continue playing or quit the game and return to the menu.
 
 ![Lose](http://i.imgur.com/F9UCa8x.png)
-
-## Bricks
-
-Bricks must be smashed with the ball to score points. Bricks at the top of "the arch" must be hit twice to score points.
-
-![Double Brick](http://i.imgur.com/OdBKwc4.png)
