@@ -20,3 +20,5 @@ Project Plan
 * [Sprint 1 User Stories](https://github.com/EnigmaticZee/BrickBash/wiki/Sprint-1---User-stories)
 * [Sprint 2 User Stories](https://github.com/EnigmaticZee/BrickBash/wiki/User-Stories---Sprint-2)
 * [Distribution Plan](https://github.com/EnigmaticZee/BrickBash/wiki/Distribution-Plan)
+* [Acceptance Test 1](https://github.com/EnigmaticZee/BrickBash/wiki/Distribution-Plan)
+* [Acceptance Test 2](https://github.com/EnigmaticZee/BrickBash/wiki/Distribution-Plan)
