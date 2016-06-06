@@ -1,4 +1,4 @@
-## Accpetance Test
+## Acceptance Test
  
 17/05/16 
 
