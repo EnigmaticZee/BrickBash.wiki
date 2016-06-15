@@ -22,3 +22,5 @@ Project Plan
 * [Distribution Plan](https://github.com/EnigmaticZee/BrickBash/wiki/Distribution-Plan)
 * [Acceptance Test 1](https://github.com/EnigmaticZee/BrickBash/wiki/Acceptance-Test-17th-May)
 * [Acceptance Test 2](https://github.com/EnigmaticZee/BrickBash/wiki/Acceptance-Test-21-05-16)
+* [Meetings](https://github.com/EnigmaticZee/BrickBash/wiki/meeting-minutes)
+
