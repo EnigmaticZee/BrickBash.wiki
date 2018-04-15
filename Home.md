@@ -10,14 +10,14 @@ Alistair Hutchings
 
 **Scripting**  
 
-Zaid Shakil  
+Zaid
 Krishna
 
 **Graphics**  
 
 Krishna  
-Zaid Shakil
+Zaid
 
 **Sound**  
 
-Zaid Shakil 
+Zaid
