@@ -164,9 +164,9 @@ Al will not be coding the game but will be closely involved in the development p
 
 Krishna Adhikari will be taking both the role of team leader and team member. He will be the team leader in programming aspect. He will be putting all the scripts together and setting up the scenes in Unity. He will be compiling all the resources and putting them together. The actual scripting will, however, be shared between Krishna and Zaid.
 
-> Zaid Shakil  
+> Zee  
 
-Zaid is also sharing the role of team leader and team member with Krishna. He will be leading the team in the graphics aspect. He would be in charge of making the graphics or finding them if required. He will be managing all the other resources like graphics and sound. Krishna will, however, be assisting him if required.
+Zee is also sharing the role of team leader and team member with Krishna. He will be leading the team in the graphics aspect. He would be in charge of making the graphics or finding them if required. He will be managing all the other resources like graphics and sound. Krishna will, however, be assisting him if required.
 
 ## Communication
 
